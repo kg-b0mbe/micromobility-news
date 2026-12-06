@@ -1,12 +1,12 @@
 {
-  "updated": "2026.12.06",
+  "updated": "2026.12.07",
   "ticker": [
-    "🇺🇸 Birdが12/15世界停止へ",
-    "🇺🇸 LimeがNY自転車入札へ",
-    "🇺🇸 SpinがSF撤退しCA撤退",
-    "🇬🇧 ロンドンeスクーター1000万回",
+    "🇺🇸 Birdが12/15に世界停止へ",
+    "🇺🇸 LimeがNY自転車シェア入札確認",
+    "🇺🇸 SpinがSF撤退しCAから完全退出",
     "🇹🇭 バンコク利用111万回突破",
-    "🇯🇵 長崎に電動シェア相次ぐ"
+    "🇬🇧 ロンドンeキック1000万回達成",
+    "🇯🇵 長崎に電動シェア参入相次ぐ"
   ],
   "pulse": [
     {
@@ -47,7 +47,7 @@
       "medal": "🥇",
       "name": "Lime",
       "meta": "米国 · 世界29カ国230都市",
-      "desc": "Q3売上$361M（+20%）・LTM初の$10億超え。2025年排出量20.6%減。NY市の自転車シェア契約へ入札意向を確認し、Citi BikeのLyftと競争へ。",
+      "desc": "Q3売上$361M（+20%）・LTM初の$10億超え。NY市の自転車シェア契約へ入札意向を確認し、Citi BikeのLyftと競争へ。SFでは大規模運行の唯一事業者に。",
       "tags": [
         "LTM初の10億ドル超",
         "NY入札を確認",
@@ -217,6 +217,13 @@
       "url": "https://zagdaily.com/micromobility/beryl-reports-rise-in-daily-use-as-riders-cite-parking-and-availability-barriers/"
     },
     {
+      "region": "na",
+      "date": "2026.12.04",
+      "title": "シカゴ市議委員会、Divvy延長契約を承認 — Limeは反対",
+      "text": "シカゴ市議会の委員会は、Lyftとの契約でDivvyの自転車・スクーターを5年延長する案を9対4で承認した。2028〜33年の契約では数千台のeバイクやスクーター、ステーション追加、会員価格の凍結、南・西側地域での割引などが含まれる。事業者Limeは一部地域からの撤退を懸念し反対。法案は来週の市議会本会議へ。",
+      "url": "https://abc7chicago.com/post/city-council-committee-take-extension-lyft-operate-divvy-bikes-opposition-scooter-company-lime/20113159/"
+    },
+    {
       "region": "as",
       "date": "2026.12.04",
       "title": "バンコク都のシェアサイクル、利用111万回突破 — 4年以内に1万2000台体制へ拡大",
@@ -278,13 +285,6 @@
       "title": "Spinがサンフランシスコでサービス終了 — カリフォルニアから完全撤退へ",
       "text": "シェアスクーター大手のSpinが、本拠地サンフランシスコでの運営を11月30日に停止し、カリフォルニア市場から完全撤退すると発表した。2019年の開始以来、市内で500万回以上の利用を記録していた。撤退後、市内で大規模に運行するスクーター事業者はLimeのみとなる。同社はボルチモアやコロンバスなどカリフォルニア州外の都市では運行を続けるという。",
       "url": "https://hoodline.com/2026/12/spin-pulls-out-of-san-francisco-leaving-lime-as-the-city-s-only-big-scooter-player/"
-    },
-    {
-      "region": "na",
-      "date": "2026.12.03",
-      "title": "NY市議会、高速eバイク禁止へ — クラス3規制と交換プログラムを可決見込み",
-      "text": "ニューヨーク市議会は、時速25マイルまで出るクラス3eバイクの販売・運転を禁止する法案を可決する見通しだ。配達員向けにクラス2への交換プログラムも設け、広告規制や事故調査タスクフォース設置など関連法案も審議される。規制は今年夏、市庁舎付近でのeバイク死亡事故を受けた包括的取り組みの一環で、第2弾は来年初めに予定されている。",
-      "url": "https://www.yahoo.com/news/politics/articles/faster-e-bikes-set-banned-203300249.html"
     }
   ],
   "stats": [
