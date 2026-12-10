@@ -1,12 +1,12 @@
 {
-  "updated": "2026.12.10",
+  "updated": "2026.12.11",
   "ticker": [
-    "🇺🇸 シカゴ市議、Divvy契約採決を延期し歩道利用に圧力",
-    "🇯🇵 チャリチャリ、アビスパ福岡と新シーズンも協働",
-    "🇬🇧 Voiの英便益、60年で2億2400万ポンドと試算",
-    "🇯🇵 LUUP、PayPay決済導入でクレカなし利用に",
-    "🇺🇸 ペン州で電動キックボード初の法枠組み法案が下院通過",
-    "🇸🇬 SimplyGoアプリからHelloRideの検索・決済が可能に"
+    "🇫🇮 Inurba、タンペレ等のシェアサイクル入札を落札",
+    "🇺🇸 サンディエゴ協議会、eバイクシェア計画を条件付き支持",
+    "🇯🇵 Luup、飲酒運転啓発ラッピングキックボードを渋谷で展開",
+    "🇸🇬 Flexar、Invers技術でカーシェア無人拠点運営",
+    "🇺🇸 シカゴ市議、Divvy契約採決を延期し圧力",
+    "🇬🇧 Voiの英便益、60年で2.24億ポンドと試算"
   ],
   "pulse": [
     {
@@ -15,31 +15,31 @@
       "en": "JAPAN",
       "ja": "日本",
       "stat": "LUUPがPayPay決済に対応",
-      "text": "LUUPがPayPay決済を導入し、クレジットカードなしでも電動キックボード・電動アシスト自転車を利用可能に。10〜20代の利用拡大を見込む。チャリチャリはアビスパ福岡と2026/27シーズンも選手デザイン自転車で協働する。"
+      "text": "LUUPがPayPay決済を導入し、クレジットカードなしでも利用可能に。10〜20代の利用拡大を見込む。Luupは渋谷で飲酒運転啓発の蓄光ラッピングキックボード30台以上を年末まで展開する。"
     },
     {
       "cls": "na",
       "flag": "🌎",
       "en": "NORTH AMERICA",
       "ja": "北米",
-      "stat": "LimeがNY自転車シェア入札へ",
-      "text": "Uber傘下のLimeがNY市の自転車シェア契約への入札を確認し、現行運営のLyft（Citi Bike）と競争へ。契約は2029年5月期限で市は新RFPを作成中。ペンシルベニア州では電動キックボード初の法枠組み法案が州下院を通過した。"
+      "stat": "ペンシルベニア州でキックボード法案通過",
+      "text": "電動キックボード初の州法枠組み法案が下院を176対27で可決。サンディエゴの協議会はeバイクシェア計画を条件付き支持し、シカゴでは市議がDivvy契約採決を延期させた。"
     },
     {
       "cls": "eu",
       "flag": "🇪🇺",
       "en": "EUROPE",
       "ja": "欧州",
-      "stat": "Voiの英便益60年で2.24億ポンド",
-      "text": "AECOM調査でVoiの英国内サービス便益は60年で2億2400万ポンド相当と試算。同等効果には最大1億1200万ポンドの公的資金が必要という。ロンドンのeキック実証は累計1000万回に達した。"
+      "stat": "Inurba、フィンランド入札を落札",
+      "text": "Inurbaがタンペレとピルッカラの公衆シェアサイクル単一事業者入札を勝ち取り、2028年春から8年契約で運行開始予定。Voiの英便益はAECOM調査で60年2.24億ポンドと試算された。"
     },
     {
       "cls": "as",
       "flag": "🌏",
       "en": "ASIA-PACIFIC",
       "ja": "アジア太平洋",
-      "stat": "シンガポールでSimplyGo連携開始",
-      "text": "シンガポールの交通系アプリSimplyGoからHelloRide自転車の検索・決済が可能に。ez-linkカードや定期券で支払え、陸上交通庁はアクティブモビリティ普及に期待。パンジャーブ州は学生向け電動バイク10万台の抽選を完了した。"
+      "stat": "パンジャーブ州で電動バイク抽選完了",
+      "text": "パキスタン・パンジャーブ州が学生向け電動バイク10万台の抽選を終え、12月15日から引き渡し開始。シンガポールのFlexarはInvers技術導入でキーレスアクセスと遠隔ロックを実現した。"
     }
   ],
   "ranking": [
@@ -182,6 +182,41 @@
   },
   "news": [
     {
+      "region": "eu",
+      "date": "2026.12.11",
+      "title": "Inurbaがフィンランド・タンペレとピルッカラのシェアサイクル入札を落札 — 2028年春から単一事業者に",
+      "text": "バルセロナ拠点のシェアモビリティ事業者Inurba Mobilityが、フィンランド・タンペレと隣接するピルッカラの公衆シェアサイクル単一事業者となる入札を勝ち取った。2028年春の運行開始を予定し、既存の700台規模のタンペレ事業を置き換え、ピルッカラにも初めてネットワークを拡大する。軽量バイクや都市ブランドのアプリなどを提案、8年間の契約期間を見込む。",
+      "url": "https://zagdaily.com/micromobility/inurba-wins-tampere-and-pirkkala-bike-share-tender/"
+    },
+    {
+      "region": "na",
+      "date": "2026.12.11",
+      "title": "サンディエゴの地区協議会、自転車マスタープランと地域eバイクシェア計画を条件付きで支持",
+      "text": "サンディエゴのダウンタウン地域計画協議会（DCPC）は、市が10月に公表した自転車マスタープラン改訂案と、地域eバイクシェア計画への支持を表明した。ただし条件付きで、eバイクシェアについては一般会計からの支出を求めないよう市議会宛ての書簡で明記した。同計画は2019年に終了した自転車シェアの空白を埋める狙い。",
+      "url": "https://inewsource.org/group-chat/downtown-san-diego-bicycle-master-plan-residents-support/"
+    },
+    {
+      "region": "jp",
+      "date": "2026.12.10",
+      "title": "Luup、「私は飲酒運転してません」ラッピングの電動キックボードを渋谷で展開 — 年末にかけ30台以上、夜は光る",
+      "text": "Luupは12月10日、「私は飲酒運転してません」とラッピングした電動キックボードの展開を発表した。安全啓発運動の一環で、同日から年末にかけて渋谷周辺で30台以上を展開する。ラッピングは蓄光素材で夜間は文字が光るほか、利用開始時に「飲酒運転は犯罪です」と鳴る音声注意機能も順次追加。効果が確認できれば導入拡大を検討する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/"
+    },
+    {
+      "region": "as",
+      "date": "2026.12.10",
+      "title": "Flexar、シンガポールでカーシェアにInvers技術導入 — キーレスアクセスと遠隔ロックを実現",
+      "text": "シンガポールのカーシェア事業者Flexarが、独InversのCloudBoxxとFleetControlを車両に導入した。キーレスアクセスや遠隔ロック、位置追跡により無人拠点運営が可能で、乗り捨てできるポイント間モデルを展開する。同国はCOE制度や自家用車の年間成長率ゼロ政策で車の所有が制約され、シェアモビリティへの追い風となっている。",
+      "url": "https://zagdaily.com/connected/flexar-deploys-car-sharing-technology-in-singapore/"
+    },
+    {
+      "region": "na",
+      "date": "2026.12.10",
+      "title": "米ノーサンプトンの鉄道跡利用団体、eバイク規制の州レベル統一を訴える",
+      "text": "eバイクの普及が進む米マサチューセッツ州で、地域の鉄道跡トレイルを守る非営利団体「Friends of Northampton Trails」が年次総会で、州による規制の統一を求めた。ヘイリー州知事提出の「Ride Safe Act」法案が審議中で、委員会は時速28マイルまでの新クラス追加や速度に基づく4段階制度も提言。市の交通委員会も方針を検討する。",
+      "url": "https://www.yahoo.com/news/us/articles/northampton-trail-nonprofit-group-urges-212809241.html"
+    },
+    {
       "region": "na",
       "date": "2026.12.09",
       "title": "シカゴ市議、歩道での自転車・キックスクーター利用を懸念 — Divvy契約採決を延期へ",
@@ -201,6 +236,13 @@
       "title": "Voiの英シェアモビリティ便益、60年で2億2400万ポンドと試算 — AECOM調査",
       "text": "Voiが委託したAECOMの調査によると、同社の英国内サービスの便益は60年間で2億2400万ポンド相当。従来型交通で同等効果を得るには最大1億1200万ポンドの公的資金が必要という。ロンドン、ケンブリッジ、グラスゴーのトリップデータをDfTの評価手法で分析。利用者の4割超が車利用を減らすと回答した。",
       "url": "https://zagdaily.com/micromobility/voi-commissioned-study-values-its-uk-shared-mobility-services-at-224m/"
+    },
+    {
+      "region": "na",
+      "date": "2026.12.08",
+      "title": "米バトンルージュのシェアサイクル撤退 — 夜間ライドやeバイク店が代替として台頭",
+      "text": "米ルイジアナ州バトンルージュで、2019年にGotchaとして始まったシェアサイクル「We Bike BR」が縮小し、運営のTandem-Mobilityが自転車を持ち去って撤退中という。市内のラックの多くは空になり、市は撤去を進める。",
+      "url": "https://www.wbrz.com/news/as-bike-share-program-exits-baton-rouge-cycling-scene-shifts-gears/"
     },
     {
       "region": "as",
@@ -243,48 +285,6 @@
       "title": "シカゴDivvy、年間利用7.5万回超え — 開業以来最多の年に",
       "text": "シカゴのシェアサイクルDivvyが年間利用回数7.5万回を突破し、過去最も忙しい年となった。同メディアの週間まとめでは、ロンドンの電動キックボード実証実験が累計1,000万回に達したほか、イタリア・ベルガモのLa BiGiが10月に26,912回と月間記録を更新。ニューヨーク市議会はクラスIII電動自転車の禁止を承認した。",
       "url": "https://micromobility.substack.com/p/divvy-surpasses-75m-rides-in-its"
-    },
-    {
-      "region": "gl",
-      "date": "2026.12.06",
-      "title": "UberがブラジルのMottuに1.25億ドル出資 — バイクレンタルの新ユニコーンに",
-      "text": "Uber主導でブラジルのバイクレンタル企業Mottuに1.25億ドルの出資が決まり、評価額は12億ドルとなり同国最新のユニコーンに。Baillie GiffordやValor Capital Groupも参加した。Uberはドライバーや配達員が約25万台のレンタルバイクを利用しやすくする商用契約も結び、ブラジルとメキシコで稼ぐ機会を広げる方針だ。",
-      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
-    },
-    {
-      "region": "eu",
-      "date": "2026.12.06",
-      "title": "パリの自転車レーンとレンタサイクルが都市サイクリングをどう変えたか — Les Frenchiesが解説",
-      "text": "Les Frenchiesが、パリで専用自転車レーンの整備、公共レンタサイクルの導入、ガイド付き自転車ツアーの展開が進んだ経緯を追い、その変化を比較・検証する。車優先だった街がどう自転車に開かれてきたのか、施策の効果をわかりやすく解説する内容だ。",
-      "url": "https://www.msn.com/en-us/news/other/how-paris-bike-lanes-and-public-bike-rentals-changed-city-cycling/vi-AA2bgMF8?ocid=BingNewsVerp"
-    },
-    {
-      "region": "as",
-      "date": "2026.12.06",
-      "title": "シンガポールのSimplyGoアプリでHelloRide自転車の検索・決済が可能に",
-      "text": "シンガポールで、交通系アプリSimplyGoからシェアサイクルHelloRideの自転車を探して借りられるようになった。近くの自転車を検索し、ez-linkカードや定期券で決済できる。陸上交通庁は通勤者の日常ニーズに応える連携だとし、アクティブモビリティの普及につながると期待を示した。HelloRideの自社アプリではPayNowなど6つの決済手段が選べる。",
-      "url": "https://www.straitstimes.com/singapore/transport/now-you-can-use-simplygo-app-to-search-and-pay-for-helloride-bicycles"
-    },
-    {
-      "region": "na",
-      "date": "2026.12.06",
-      "title": "バンクーバー市議会、自転車レーン拡充案を満場一致で承認 — ブロードウェイは議論も、サービス不足地域は歓迎",
-      "text": "カナダ・バンクーバー市議会が、自転車レーンに関する動議を満場一致で承認した。ブロードウェイの自転車レーンをめぐっては議会内で意見が分かれたものの、動議にはサービスが行き届いていない地域への改善策の実施が盛り込まれており、これらの地域から歓迎の声が上がっている。",
-      "url": "https://www.thespec.com/news/canada/vancouver-bike-lanes-get-unanimous-approval-give-underserved-neighbourhoods-cause-for-celebration/article_3cca5f7e-beed-5bf1-8f26-2df25e0d33eb.html"
-    },
-    {
-      "region": "na",
-      "date": "2026.12.05",
-      "title": "Uber出資のLime、NY自転車シェア入札へ — Lyftとの競争激化",
-      "text": "Uber傘下のLimeが、ニューヨーク市の自転車シェア契約への入札意向を確認した。現行運営者のLyft（Citi Bike）との契約は2029年5月に期限を迎え、市は新たなRFPを作成中という。Limeは世界230以上の都市で事業を展開する。",
-      "url": "https://finance.yahoo.com/small-business/articles/uber-backed-lime-eyes-nyc-200847712.html"
-    },
-    {
-      "region": "na",
-      "date": "2026.12.05",
-      "title": "シアトル市長候補が夜間レンタル電動キックボードの貸し出し禁止に賛同 — 研究者は午後9時〜午前5時の規制を提案",
-      "text": "電動キックボードのけがを減らすため、午後9時から午前5時までレンタルを禁止する夜間貸し出し規制を研究者が提案した。例外も設ける案という。これについてGee氏は「やつらを閉じ込めろ」と述べ、夜間の貸し出し禁止に支持を表明。一方のUrsula氏は異なる見解を示しており、規制をめぐる議論が注目を集めている。",
-      "url": "https://mynorthwest.com/kiro-opinion/e-scooter-curfew-lock/4307729"
     }
   ],
   "stats": [
